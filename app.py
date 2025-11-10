@@ -1,3 +1,4 @@
+import utils.session
 import fitz 
 import chromadb
 from sentence_transformers import SentenceTransformer
